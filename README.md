@@ -52,7 +52,7 @@ and requires **Java 25** and a recent Loom/Gradle.
    fetched in the environment I built this in). If you have Gradle installed
    locally, run:
    ```
-   gradle wrapper --gradle-version 9.4
+   gradle wrapper --gradle-version 9.4.1
    ```
    in the project root once — that will generate `gradlew`, `gradlew.bat`,
    and the wrapper jar for you. After that, use `./gradlew build` as usual.
