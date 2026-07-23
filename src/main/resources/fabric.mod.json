@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "free-enchant",
+	"version": "${version}",
+	"name": "Free Enchant",
+	"description": "Right-click an enchanting table to pick any enchantment at any level for free - no levels, no lapis, no RNG.",
+	"authors": ["You"],
+	"contact": {},
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.example.freeenchant.FreeEnchantMod"
+		],
+		"client": [
+			"com.example.freeenchant.client.FreeEnchantModClient"
+		]
+	},
+	"mixins": [
+		"free-enchant.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"fabric": "*",
+		"minecraft": "26.1.x",
+		"java": ">=25"
+	}
+}

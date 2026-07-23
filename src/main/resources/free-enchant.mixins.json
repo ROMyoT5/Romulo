@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"minVersion": "0.13.0",
+	"package": "com.example.freeenchant.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"EnchantmentTableBlockMixin"
+	],
+	"client": [],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
